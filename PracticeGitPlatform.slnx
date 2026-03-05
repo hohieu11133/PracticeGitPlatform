@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="ScenarioService/ScenarioService.csproj" Id="0ca28210-cfdb-4861-9549-8ca16bfd8cdc" />
+</Solution>
