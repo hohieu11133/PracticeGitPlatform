@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="ApiGateway/ApiGateway.csproj" />
   <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="GithubService/GithubService.csproj" Id="3c26faf4-4b0e-4947-a78f-23409928f172" />
   <Project Path="ProblemService/ProblemService.csproj" Id="a5c9c3a7-d1a7-4192-8107-10259c025ec8" />
 </Solution>

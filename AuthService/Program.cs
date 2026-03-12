@@ -76,7 +76,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseHttpsRedirection();
+//app.UseHttpsRedirection();
 
 // Lưu ý: UseAuthentication phải luôn nằm TRƯỚC UseAuthorization
 app.UseAuthentication();

@@ -54,7 +54,8 @@ namespace ProblemService.Controllers
                 ProblemId = problem.Id,
                 Title = problem.Title,
                 UserId = problem.UserId,
-                CreatedAt = problem.CreatedAt
+                CreatedAt = problem.CreatedAt,
+                GitHubRepoUrl = problem.GitHubRepoUrl
             };
 
             // Gọi service bắn event lên topic 'problem-created'
